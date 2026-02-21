@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Sio's Mastodon Customizer",
+  "version": "1.1",
+  "content_scripts": [
+    {
+      "matches": ["https://hub.mtf.party/*"], 
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["material-symbols.woff2"],
+      "matches": ["https://hub.mtf.party/*"]
+    }
+  ]
+}
